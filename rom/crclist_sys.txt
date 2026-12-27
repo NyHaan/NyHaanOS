@@ -1,0 +1,6 @@
+CRC-LIST
+dtbo_ab 0x578bd450
+vbmeta_ab 0xf2952de8
+vbmeta_system_ab 0xa370b194
+boot_ab 0xb4980039
+vendor_boot_ab 0x2f50ef95

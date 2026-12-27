@@ -1,0 +1,23 @@
+# Compilación
+out/
+tools/
+__pycache__/
+*.apk
+*.idsig
+
+# Animación de encendido (se genera; va en la Release)
+modulos/encendido/boot*/
+modulos/encendido/modulo/encendido.zip*
+
+# Claves y datos privados: nunca al repo
+*.keystore
+*.jks
+*.pem
+*.env
+keybox*.xml
+
+# ROM, audios ajenos y registros
+*.img
+*.part*
+modulos/sonidos-ios/ui/
+*.log

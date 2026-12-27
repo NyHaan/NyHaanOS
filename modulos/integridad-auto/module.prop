@@ -1,0 +1,6 @@
+id=integridad_auto
+name=Integridad automatica
+version=1.0
+versionCode=1
+author=NyHaan
+description=Mantiene Tricky Store en modo TEE propio para Play, GMS y Claude (revisa cada 6 h)

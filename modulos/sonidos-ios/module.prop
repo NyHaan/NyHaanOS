@@ -1,0 +1,6 @@
+id=sonidos_ios
+name=Sonidos del sistema
+version=1.0
+versionCode=1
+author=NyHaan
+description=Pone tus propios sonidos de sistema (carpeta ui) encima de los de MIUI sin tocar /product. Para volver atras: desactivar o borrar este modulo y reiniciar.

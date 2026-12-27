@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.esteban.qrwifi"
+    android:versionCode="3"
+    android:versionName="1.2">
+
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="34" />
+
+    <application
+        android:label="Arreglo QR WiFi"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:allowBackup="false">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="Arregla el lector QR de Ajustes - WiFi en el POCO F4 GT (tamano de imagen de la camara)" />
+        <meta-data android:name="xposedminversion" android:value="82" />
+    </application>
+</manifest>
+
+

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.esteban.redapps"
+    android:versionCode="1"
+    android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="34" />
+    <application
+        android:label="Arreglo red de apps"
+        android:icon="@android:drawable/stat_sys_download_done"
+        android:allowBackup="false">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="Evita que Pinterest y X se cierren por el Cronet antiguo de Android (libcronet.114)" />
+        <meta-data android:name="xposedminversion" android:value="82" />
+    </application>
+</manifest>

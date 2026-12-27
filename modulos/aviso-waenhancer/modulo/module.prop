@@ -1,0 +1,6 @@
+id=waenhancer_aviso
+name=Aviso WaEnhancer
+version=1.0
+versionCode=1
+author=NyHaan
+description=Una vez al dia avisa cuando hay WaEnhancer nuevo (GitHub oficial); se instala al tocarla

@@ -1,0 +1,6 @@
+id=nyhaan_encendido
+name=Encendido NyHaanOS
+version=1.1
+versionCode=2
+author=NyHaan
+description=Animacion de encendido: un casete que gira y rebobina, con ruido de cinta vieja. No toca /product; al desactivarlo vuelve la original.
