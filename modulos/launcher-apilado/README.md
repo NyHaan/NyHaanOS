@@ -18,7 +18,7 @@ El APK es de Xiaomi y no se reparte aquí. Necesitas `MiuiHome` **6.01.03.1924**
 
 Sin ese APK el módulo no hace nada.
 
-`service.sh` apaga además el medidor de fluidez de Android (`interaction_jank_monitor`), que cerraba este launcher porque no conoce sus tipos de animación.
+`service.sh` apaga además el medidor de fluidez de Android (`interaction_jank_monitor`), que cerraba este launcher porque no conoce sus tipos de animación. El sistema lo vuelve a encender tras cada arranque, así que lo revisa cada minuto durante la primera media hora y luego cada 30 minutos.
 
 ## Apagar
 

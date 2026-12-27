@@ -22,12 +22,14 @@ fi
 [ -f "$MODDIR/.aplicado" ] || { settings put global task_stack_view_layout_style 2; touch "$MODDIR/.aplicado"; }
 
 # El launcher 6.01 manda tipos de animacion que Android 14 no conoce y su medidor de fluidez lo cierra
-# (ArrayIndexOutOfBounds en InteractionJankMonitor). Se apaga el medidor; al reiniciar volvia a "true" (24/12/2026).
+# (ArrayIndexOutOfBounds en InteractionJankMonitor). Se apaga el medidor. El sistema lo vuelve a encender
+# poco despues de arrancar: se revisa cada minuto durante la primera media hora y luego cada 30 minutos.
+n=0
 while true; do
   if [ "$(device_config get interaction_jank_monitor enabled)" != "false" ]; then
     device_config put interaction_jank_monitor enabled false
     echo "$(date) medidor de fluidez apagado, queda en $(device_config get interaction_jank_monitor enabled)" >> $MODDIR/medidor.log
     tail -50 $MODDIR/medidor.log > $MODDIR/medidor.tmp && mv $MODDIR/medidor.tmp $MODDIR/medidor.log
   fi
-  sleep 1800
+  if [ $n -lt 30 ]; then n=$((n+1)); sleep 60; else sleep 1800; fi
 done

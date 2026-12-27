@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.0.1 — 27 de diciembre de 2026
+
+- **Launcher apilado**: el sistema volvía a encender el medidor de fluidez (`interaction_jank_monitor`) poco después de arrancar y el launcher podía cerrarse durante la primera media hora. Ahora se revisa cada minuto al principio y luego cada 30 minutos.
+
 ## 1.0 — 27 de diciembre de 2026
 
 Primera versión pública.

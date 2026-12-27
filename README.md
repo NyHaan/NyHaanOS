@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NyHaanOS-1.0-f4a6e0?style=for-the-badge&labelColor=0b060a" alt="NyHaanOS 1.0">
+  <img src="https://img.shields.io/badge/NyHaanOS-1.0.1-f4a6e0?style=for-the-badge&labelColor=0b060a" alt="NyHaanOS 1.0.1">
   <img src="https://img.shields.io/badge/HyperOS-2.0.8.0-f4a6e0?style=for-the-badge&labelColor=0b060a" alt="HyperOS 2.0.8.0">
   <img src="https://img.shields.io/badge/Android-14-f4a6e0?style=for-the-badge&labelColor=0b060a" alt="Android 14">
   <img src="https://img.shields.io/badge/ingres-Redmi_K50_Gaming-f4a6e0?style=for-the-badge&labelColor=0b060a" alt="ingres">
